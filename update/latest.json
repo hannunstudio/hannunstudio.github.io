@@ -1,10 +1,10 @@
 {
-  "version": "1.9.999999999",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.999999999/HannunStudio-Setup-1.9.999999999.exe",
-  "sha256": "f986c3581bae94f90188f864a8d8f81694b887ac049b67adad62e49617628c63",
-  "size": 176802587,
-  "notes": "그림 받기 누락 고침 · zip/그림으로 고르기 · 영상도 받기 · 코네 · 사이트 다운로더 저장 오류 고침 · LP 재생 줄 · 가사 찾기 · 색 테마 15종(네온) · 렉 줄이기(타임라인 · 시간의 강 · 영상 · 동시 재생)",
-  "notesEn": "Image download no longer skips pictures (zip or images, videos too, kone.gg), site downloaders can save files, LP-style music player, lyrics, 15 color themes incl. neon, faster timeline/river/video/multi playback",
+  "version": "1.9.9999999991",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999991/HannunStudio-Setup-1.9.9999999991.exe",
+  "sha256": "959838f97d1af472895a028e1027647f7863d268fd31774e2c32e3ebe857630d",
+  "size": 176812640,
+  "notes": "안정화: 지운 영상 · 곡을 누르면 다른 파일이 열리던 것 고침 · 지운 · 깨진 영상 안내 · 설정 화면이 저절로 다시 그려지던 것 고침 · 닫힌 화면 오류 고침 · 오래 켜 둘 때 안정성",
+  "notesEn": "Stability: deleted files no longer open a different file, clear notice for missing or broken videos, settings no longer redraw by themselves, fixes for long sessions",
   "date": "2026-11-28",
-  "sig": "fXFp2uWmHpVnndiLgq2lmrG10Ndjn8iEW4OAEBIgZOgqPWZgeArab1iSjnRZgR_ZwwEadFu_WJVvpAqVIQ9UCA"
+  "sig": "nqDk-o8VPRSedtBBj4Hxt2Ga2bhYAMSzT-T8d2YLBVCOYRowNrZqxPBPdtV507wUCKfDTGyUIDJSEFBQXg7qBQ"
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999991",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999991/HannunStudio-Setup-1.9.9999999991.exe",
-  "sha256": "959838f97d1af472895a028e1027647f7863d268fd31774e2c32e3ebe857630d",
-  "size": 176812640,
-  "notes": "안정화: 지운 영상 · 곡을 누르면 다른 파일이 열리던 것 고침 · 지운 · 깨진 영상 안내 · 설정 화면이 저절로 다시 그려지던 것 고침 · 닫힌 화면 오류 고침 · 오래 켜 둘 때 안정성",
-  "notesEn": "Stability: deleted files no longer open a different file, clear notice for missing or broken videos, settings no longer redraw by themselves, fixes for long sessions",
-  "date": "2026-11-28",
-  "sig": "nqDk-o8VPRSedtBBj4Hxt2Ga2bhYAMSzT-T8d2YLBVCOYRowNrZqxPBPdtV507wUCKfDTGyUIDJSEFBQXg7qBQ"
+  "version": "1.9.9999999992",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999992/HannunStudio-Setup-1.9.9999999992.exe",
+  "sha256": "696dc33d55e13b26a91f57ebea24f69b678cc8e1e445886385f0da13def3c296",
+  "size": 176814569,
+  "notes": "그림 받기를 할 때 사이트의 '전체 받을까요?' 확인 창을 앱이 알아서 넘기고, 받는 속도를 높였어요",
+  "notesEn": "Image download now handles the site's 'download all?' confirm automatically and downloads faster.",
+  "date": "2026-12-01",
+  "sig": "S4LtAgqZ020qz7hg3dPoK-udpj9O2029moSb8H2xhCrqO5UDzkTgvXY0zeBFhZTn1ueR63e6AmNt9IqB4iwbCQ"
 }

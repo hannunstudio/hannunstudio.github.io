@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999992",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999992/HannunStudio-Setup-1.9.9999999992.exe",
-  "sha256": "696dc33d55e13b26a91f57ebea24f69b678cc8e1e445886385f0da13def3c296",
-  "size": 176814569,
-  "notes": "그림 받기를 할 때 사이트의 '전체 받을까요?' 확인 창을 앱이 알아서 넘기고, 받는 속도를 높였어요",
-  "notesEn": "Image download now handles the site's 'download all?' confirm automatically and downloads faster.",
+  "version": "1.9.9999999993",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999993/HannunStudio-Setup-1.9.9999999993.exe",
+  "sha256": "035f04aae35cc5ef39b4486b9450bac7c781976cd569d22b2f2b9d0e60b90d5a",
+  "size": 176810200,
+  "notes": "'⋯ 자세히' 메뉴에서 체크하거나 단추를 고를 때 칸이 밀려나던 것을 고쳤어요",
+  "notesEn": "Fixed the More menu shifting while you check or pick items",
   "date": "2026-12-01",
-  "sig": "S4LtAgqZ020qz7hg3dPoK-udpj9O2029moSb8H2xhCrqO5UDzkTgvXY0zeBFhZTn1ueR63e6AmNt9IqB4iwbCQ"
+  "sig": "BnoXRY8WGQe5B7Z3OwmP97SJdfbXCPmQjYFI5LG85XLEmGJnch_RXRZ7n7_LwPnqqgxiY6xFrF2y2-Dl32s1Bg"
 }

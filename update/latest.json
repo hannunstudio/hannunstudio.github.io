@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999993",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999993/HannunStudio-Setup-1.9.9999999993.exe",
-  "sha256": "035f04aae35cc5ef39b4486b9450bac7c781976cd569d22b2f2b9d0e60b90d5a",
-  "size": 176810200,
-  "notes": "'⋯ 자세히' 메뉴에서 체크하거나 단추를 고를 때 칸이 밀려나던 것을 고쳤어요",
-  "notesEn": "Fixed the More menu shifting while you check or pick items",
-  "date": "2026-12-01",
-  "sig": "BnoXRY8WGQe5B7Z3OwmP97SJdfbXCPmQjYFI5LG85XLEmGJnch_RXRZ7n7_LwPnqqgxiY6xFrF2y2-Dl32s1Bg"
+  "version": "1.9.9999999994",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999994/HannunStudio-Setup-1.9.9999999994.exe",
+  "sha256": "d9ccc8e012cd67724c863cae630bc590e81e9265f6d4ff83c3422485a2c499ba",
+  "size": 176811235,
+  "notes": "웹 브라우저: 위쪽을 줄여 페이지를 넓게(☰ 메뉴), 새 탭 개선(링크는 새 탭으로, 빈 탭 안 쌓임, Ctrl+T·W·Tab)",
+  "notesEn": "Web browser: compact top bar with a menu button, links open in new tabs, no stacked blank tabs, Ctrl+T/W/Tab",
+  "date": "2026-12-02",
+  "sig": "UwPaYwVUGSU4wMtWHo1_WjteLoN9LeGhV1Sr4Of_2weaXdtLt7lH2VDfM2kkEUsNlLio3Ek5UNloxzloWS8QDg"
 }

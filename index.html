@@ -19,7 +19,8 @@
 <header class="top"><div class="bar">
   <a class="brand" href="#"><img src="img/logo.png" alt="">HANNUN <b>STUDIO</b></a>
   <nav class="links"><a href="#look">꾸미기</a><a href="#features">기능</a><a href="#price">가격</a><a href="#faq">질문</a><a class="keep" href="en/">English</a></nav>
-  <a class="btn primary sm" href="https://8444065425927.gumroad.com/l/hannunstudio">구매하기</a>
+  <a class="btn primary sm" href="https://apps.microsoft.com/detail/9MZ9CZ7092DV">스토어에서 받기</a>
+  <button class="burger" id="burger" aria-label="메뉴" aria-expanded="false">☰</button>
 </div></header>
 
 <main>
@@ -28,10 +29,15 @@
   <h1>흩어진 영상 · 사진 · 게임을<br><span class="grad">한눈에</span></h1>
   <p class="sub">PC 여기저기 흩어진 영상 · 사진 묶음 · ZIP · 게임 · 음악 · 책을 폴더째 정리하고, 한 앱 안에서 보고 · 틀고 · 플레이하세요. 색도 모양도 <b style="color:#fff">내 마음대로</b>.</p>
   <div class="cta">
-    <a class="btn primary lg" href="https://github.com/hannunstudio/hannunstudio.github.io/releases/latest/download/HannunStudio-Setup.exe">30일 무료 체험 받기</a>
-    <a class="btn lg" href="#price">정품 ₩12,900</a>
+    <a class="btn store lg" href="https://apps.microsoft.com/detail/9MZ9CZ7092DV"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="11" height="11" fill="#f25022"/><rect x="13" width="11" height="11" fill="#7fba00"/><rect y="13" width="11" height="11" fill="#00a4ef"/><rect x="13" y="13" width="11" height="11" fill="#ffb900"/></svg><span><small>가장 편하게 받기</small>Microsoft Store에서 받기</span></a>
+    <a class="btn lg" href="https://github.com/hannunstudio/hannunstudio.github.io/releases/latest/download/HannunStudio-Setup.exe">설치 파일 직접 받기 (.exe)</a>
   </div>
-  <small>Windows 10 · 11 (64비트) · 설치하면 바로 모든 기능</small>
+  <small>Windows 10 · 11 (64비트) · 30일 동안 모든 기능 · 스토어로 받으면 “알 수 없는 게시자” 경고 없이 설치되고 업데이트도 스토어가 해 줘요</small>
+  <div class="tophone">
+    <b>📱 지금 폰으로 보고 계세요?</b>
+    <p>한눈 스튜디오는 윈도 PC용 앱이에요. PC에서 받을 수 있게 링크를 남겨 두세요.</p>
+    <div><a class="btn primary sm" href="mailto:?subject=%ED%95%9C%EB%88%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%20(PC%EC%97%90%EC%84%9C%20%EB%B0%9B%EA%B8%B0)&body=https%3A%2F%2Fhannunstudio.github.io%2F">내 메일로 링크 보내기</a><button class="btn sm" id="copylink" type="button">링크 복사</button></div>
+  </div>
 
   <div class="stage rv">
     <span class="chip c1">🎬 <b>영상</b> 이어 보기 · 구간 반복</span>
@@ -132,12 +138,21 @@
   <div class="eyebrow">PRICE</div>
   <h2 class="h rv">한 번 결제, <span class="grad">끝</span></h2>
   <p class="lead rv">30일 동안 모든 기능을 무료로 써 보고 결정하세요.</p>
-  <div class="price-wrap rv"><div class="pcard">
-    <div class="amt">₩12,900 <small>/ 한 번 결제</small></div>
-    <ul><li>정품 키 1개 (PC 1대)</li><li>1.x 업데이트 모두 무료</li><li>결제 후 이메일로 정품 키가 바로 와요</li><li>결제 · 세금 · 영수증은 검로드(Gumroad)가 처리해요</li></ul>
-    <a class="btn primary lg" href="https://8444065425927.gumroad.com/l/hannunstudio">구매하기</a>
-    <p class="fine">구매 전 <a href="refund.html">환불 정책</a> · <a href="terms.html">이용 약관</a>을 확인해 주세요.</p>
-  </div></div>
+  <div class="price-wrap two rv">
+  <div class="pcard free">
+    <h3>30일 무료 체험</h3>
+    <div class="amt">₩0</div>
+    <ul><li>모든 기능 그대로</li><li>카드 등록 필요 없음</li><li>마음에 들면 키만 넣어 계속 사용</li></ul>
+    <a class="btn lg" href="https://apps.microsoft.com/detail/9MZ9CZ7092DV">Microsoft Store에서 받기</a>
+  </div>
+  <div class="pcard">
+    <h3>정품 · 한 번 결제</h3>
+    <div class="amt">₩12,900</div>
+    <ul><li>정품 키 1개 (PC 1대)</li><li>1.x 업데이트 모두 무료</li><li>결제하면 키가 이메일로 바로 와요 → 앱 설정 → 정보에 입력</li><li>결제 · 영수증은 검로드(Gumroad)가 처리해요</li></ul>
+    <a class="btn primary lg" href="https://8444065425927.gumroad.com/l/hannunstudio">정품 키 구매하기</a>
+    <p class="fine">구매 전 <a href="refund.html">환불 정책</a> · <a href="terms.html">이용 약관</a>을 확인해 주세요. 판매자: 리앤메</p>
+  </div>
+  </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -147,7 +162,7 @@
     <details><summary>어떤 PC 에서 돌아가나요?</summary><p>윈도 10 · 11 (64비트). 맥은 아직 지원하지 않아요.</p></details>
     <details><summary>정품 키 하나로 몇 대에 쓰나요?</summary><p>PC 1대예요. PC 를 바꾸면 설정 → 정보에서 키를 지우고 새 PC 에 등록하면 돼요.</p></details>
     <details><summary>인터넷이 꼭 있어야 하나요?</summary><p>정품 키를 처음 등록할 때와 업데이트를 받을 때만 필요해요. 나머지는 인터넷 없이 돼요.</p></details>
-    <details><summary>설치할 때 "알 수 없는 게시자" 경고가 떠요</summary><p>아직 코드 서명을 받기 전이라 그래요. '추가 정보 → 실행'을 누르면 설치돼요.</p></details>
+    <details><summary>설치할 때 "알 수 없는 게시자" 경고가 떠요</summary><p><a href="https://apps.microsoft.com/detail/9MZ9CZ7092DV">Microsoft Store에서 받으면</a> 이 경고가 뜨지 않아요. 설치 파일을 직접 받았다면 아직 코드 서명 전이라 그래요. '추가 정보 → 실행'을 누르면 설치돼요.</p></details>
     <details><summary>앱이 이상하면 어떻게 하나요?</summary><p>설정 → 정보 → 도움말에서 '진단 정보 저장'을 누르면 문의용 파일이 만들어져요 (개인 파일 이름은 들어 있지 않아요). 아래 문의 메일로 보내 주세요.</p></details>
     <details><summary>환불되나요?</summary><p>결제 후 14일 안에 연락 주시면 환불해 드려요. 자세한 건 <a href="refund.html">환불 정책</a>을 봐 주세요.</p></details>
   </div>
@@ -155,12 +170,15 @@
 
 <div class="final wrap rv">
   <h2>지금 <span class="grad">한눈에</span> 정리해 볼까요?</h2>
-  <a class="btn primary lg" href="https://github.com/hannunstudio/hannunstudio.github.io/releases/latest/download/HannunStudio-Setup.exe">30일 무료 체험 받기</a>  <p class="muted" style="margin-top:14px;font-size:13px;opacity:.75">공식 주소(hannunstudio.github.io)에서만 받아 주세요. 다른 곳에서 받은 설치 파일은 바뀌었을 수 있어요. 받은 파일의 SHA-256 값은 <a href="update/latest.json">update/latest.json</a> 의 sha256 과 같아야 해요 (PowerShell: <code>Get-FileHash 파일이름</code>).</p>
+  <div class="cta"><a class="btn store lg" href="https://apps.microsoft.com/detail/9MZ9CZ7092DV"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="11" height="11" fill="#f25022"/><rect x="13" width="11" height="11" fill="#7fba00"/><rect y="13" width="11" height="11" fill="#00a4ef"/><rect x="13" y="13" width="11" height="11" fill="#ffb900"/></svg><span><small>30일 무료 체험</small>Microsoft Store에서 받기</span></a><a class="btn lg" href="https://github.com/hannunstudio/hannunstudio.github.io/releases/latest/download/HannunStudio-Setup.exe">설치 파일 직접 받기</a></div>
+  <p class="muted" style="margin-top:14px;font-size:13px;opacity:.75">설치 파일은 공식 주소(hannunstudio.github.io)에서만 받아 주세요. 다른 곳에서 받은 설치 파일은 바뀌었을 수 있어요. 받은 파일의 SHA-256 값은 <a href="update/latest.json">update/latest.json</a> 의 sha256 과 같아야 해요 (PowerShell: <code>Get-FileHash 파일이름</code>).</p>
 </div>
 
 <section id="en" style="padding-top:30px"><div class="wrap">
+  <details class="enfold"><summary>English summary</summary>
   <p class="enblurb"><b>Hannun Studio</b> is a Windows desktop app that organizes the videos, photo folders, ZIP archives and PC games scattered across your drives into one customizable library. Play any video format (with on-device subtitles and translation), browse photo folders and ZIPs without extracting, launch PC games (Steam / Microsoft Store / Epic / GOG detected automatically) inside app tabs, and control it from your phone. Everything stays on your PC.<br><br>
   One-time ₩12,900 in Korea (US$8.99 elsewhere) for one PC, with a 30-day free trial. Payments, taxes and receipts are handled by Gumroad as the merchant of record. See <a href="terms.html">Terms</a>, <a href="privacy.html">Privacy</a> and <a href="refund.html">Refund policy</a>. Contact: <a href="mailto:yns747@gmail.com">yns747@gmail.com</a> · <a href="en/">English page →</a></p>
+  </details>
 </div></section>
 </main>
 
@@ -172,6 +190,18 @@
 <script>
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  // 폰 메뉴
+  var bg = $('#burger'), nv = $('nav.links');
+  function menu(on) { nv.classList.toggle('open', on); bg.setAttribute('aria-expanded', on); }
+  bg.addEventListener('click', function (e) { e.stopPropagation(); menu(!nv.classList.contains('open')); });
+  document.addEventListener('click', function () { menu(false); });
+  // 링크 복사
+  var cp = $('#copylink');
+  cp.addEventListener('click', function () {
+    var done = function () { cp.textContent = '복사했어요'; setTimeout(function () { cp.textContent = '링크 복사'; }, 2000); };
+    var u = 'https://hannunstudio.github.io/';
+    navigator.clipboard ? navigator.clipboard.writeText(u).then(done, function () { prompt('이 주소를 복사하세요', u); }) : prompt('이 주소를 복사하세요', u);
+  });
   // 흐르는 띠
   var words = ['영상 이어 보기', '구간 반복', '배속 · 캡처 · 녹화', '사진 부채꼴 펼치기', 'ZIP 풀지 않고 보기', '멀티 패널', '영상 보드', '게임 안전 검사', '게임 소리 따로 끄기', '음악 가사 · 큐', '책 · PDF 뷰어', '숨긴 모음', '끌어서 정리', '홈 위젯 꾸미기', '룩 팩 공유', '폰 리모컨', '앱 안 업데이트'];
   var m = $('#marq'); m.innerHTML = words.concat(words).map(function (w) { return '<span><b>✦</b>' + w + '</span>'; }).join('');

@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999994",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999994/HannunStudio-Setup-1.9.9999999994.exe",
-  "sha256": "d9ccc8e012cd67724c863cae630bc590e81e9265f6d4ff83c3422485a2c499ba",
-  "size": 176811235,
-  "notes": "웹 브라우저: 위쪽을 줄여 페이지를 넓게(☰ 메뉴), 새 탭 개선(링크는 새 탭으로, 빈 탭 안 쌓임, Ctrl+T·W·Tab)",
-  "notesEn": "Web browser: compact top bar with a menu button, links open in new tabs, no stacked blank tabs, Ctrl+T/W/Tab",
-  "date": "2026-12-02",
-  "sig": "UwPaYwVUGSU4wMtWHo1_WjteLoN9LeGhV1Sr4Of_2weaXdtLt7lH2VDfM2kkEUsNlLio3Ek5UNloxzloWS8QDg"
+  "version": "1.9.9999999995",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999995/HannunStudio-Setup-1.9.9999999995.exe",
+  "sha256": "3064a0a5a96d63c2f82f99377fef688427a88e7f8a29ce2c70e78a48130bf4c5",
+  "size": 176856293,
+  "notes": "PPT·워드 문서를 앱 안에서 원래 모양으로 보기, 책 화면 단추 정리(꾸미기·번역·편집, 목차·형광펜·메모), 설정 화면을 10개 분류로 정리하고 찾기·보안 상태판 추가, 자동 잠금·숨긴 항목 PIN·게임 세이브 백업",
+  "notesEn": "View PowerPoint and Word files inside the app with their original layout, tidier book toolbar, settings reorganized into 10 categories with search and a security panel, auto-lock, PIN for hidden items, game save backup",
+  "date": "2026-12-14",
+  "sig": "eETUf5M6wxtj7Hv8pMCD5_oNgR1VX5cvhTjgj_MrH_Hpbg_9TIWPyWrGZ2wkEBJkt1LxKApNJkn6RujKu5AwCA"
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999996",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999996/HannunStudio-Setup-1.9.9999999996.exe",
-  "sha256": "653d95ff6bd931cd04e8e0c36a69a6fe56fd2d739a367cf99ef9f792c8749a5e",
-  "size": 176875055,
-  "notes": "폰: 영상을 폴더별로 들어가며 보기 · 꾹 누르면 미리 보기와 빠른 메뉴(폴더에서 보기 · 찜 · 다 봄) · 다음 영상으로 카드처럼 넘어가기 · 회차 줄 · 두 번 톡 10초 넘기기 · 끝나기 전 다음 영상 안내 · PC 화면 한 번에 켜기 · 고정해서 확대 · 돋보기로 정확히 클릭 · 리모컨 반응 빨라짐 / PC: 미리보기 칸에 '폴더에서 보기'",
-  "notesEn": "Phone: browse videos by folder, long-press preview menu, card-style next-video swipe, episode strip, double-tap skip, up-next card, one-tap PC screen with lock-zoom and magnifier click, snappier remote. PC: Show in folder button in preview panel.",
+  "version": "1.9.9999999997",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999997/HannunStudio-Setup-1.9.9999999997.exe",
+  "sha256": "3559c3e480ee6552152eff3cdb27c8b6c58851ea3b71b973e1506d2a26f8c947",
+  "size": 176953566,
+  "notes": "모양 설정 새로 — 밝기(어두움 · 밝음 · 시간 따라 자동) · 색감 12가지와 내 색 · 재질 7가지(유리 · 종이결 · 금속 · 네온 · 나무결 …)를 미리보기 보며 고르기 / 홈 — 보기 방식 줄(타임라인 · 칸반 · 피드 · 묶음 · 진열장), 칸마다 보기 방식, 주제가 돌아가는 큰 화면, 새 위젯 20개, 오른쪽 클릭으로 칸 숨기기 · 지우기 / 단추 · 창 · 메뉴의 그림자와 움직임 다듬기 / 플레이어 — 연속 넘기기 · 자막 모양 · 그림 확대 매끄럽게 / 받기 창 — 받지 못한 것 모두 다시 받기 · 끝난 것 치우기 / 게임 창 탭 키보드 이동 · 크기 기억 / 키보드로 메뉴 · 창 쓰기, 흐린 글씨 또렷하게 / 표지 만들기 · 폴더 훑기 빨라짐 / 폰 — 화면만 가로로 돌리기, 사진 넘기기 · 확대, 첫 화면 빨리 뜨기",
+  "notesEn": "New look settings with brightness, 12 colors and 7 materials. Home view modes, per-row views, rotating banner, 20 new widgets and quick remove. Polished buttons, menus and windows. Smoother player skipping and picture zoom, subtitle styles. Retry all failed downloads. Keyboard-friendly menus and dialogs, clearer small text. Faster thumbnails and folder scanning. Phone: rotate the screen only, photo swipe and zoom, faster start.",
   "date": "2026-12-15",
-  "sig": "NAauQxjUaA1pjeNAJRwFC2Se-TNKkNjgmQM9UZYdZFYVAuJf0TEcLjBLCnJtrGiz_0fJP5bgMomTQ6Jid8-IDA"
+  "sig": "guDrdfZGVGxbIeFVnbncZpvlCwzCbAMHfDyC4wCbN61bKafr-3H9BjJs0voVlhNKd_TwxkFgglmd1PclwlMJAw"
 }

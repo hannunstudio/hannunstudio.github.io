@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999995",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999995/HannunStudio-Setup-1.9.9999999995.exe",
-  "sha256": "3064a0a5a96d63c2f82f99377fef688427a88e7f8a29ce2c70e78a48130bf4c5",
-  "size": 176856293,
-  "notes": "PPT·워드 문서를 앱 안에서 원래 모양으로 보기, 책 화면 단추 정리(꾸미기·번역·편집, 목차·형광펜·메모), 설정 화면을 10개 분류로 정리하고 찾기·보안 상태판 추가, 자동 잠금·숨긴 항목 PIN·게임 세이브 백업",
-  "notesEn": "View PowerPoint and Word files inside the app with their original layout, tidier book toolbar, settings reorganized into 10 categories with search and a security panel, auto-lock, PIN for hidden items, game save backup",
-  "date": "2026-12-14",
-  "sig": "eETUf5M6wxtj7Hv8pMCD5_oNgR1VX5cvhTjgj_MrH_Hpbg_9TIWPyWrGZ2wkEBJkt1LxKApNJkn6RujKu5AwCA"
+  "version": "1.9.9999999996",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999996/HannunStudio-Setup-1.9.9999999996.exe",
+  "sha256": "653d95ff6bd931cd04e8e0c36a69a6fe56fd2d739a367cf99ef9f792c8749a5e",
+  "size": 176875055,
+  "notes": "폰: 영상을 폴더별로 들어가며 보기 · 꾹 누르면 미리 보기와 빠른 메뉴(폴더에서 보기 · 찜 · 다 봄) · 다음 영상으로 카드처럼 넘어가기 · 회차 줄 · 두 번 톡 10초 넘기기 · 끝나기 전 다음 영상 안내 · PC 화면 한 번에 켜기 · 고정해서 확대 · 돋보기로 정확히 클릭 · 리모컨 반응 빨라짐 / PC: 미리보기 칸에 '폴더에서 보기'",
+  "notesEn": "Phone: browse videos by folder, long-press preview menu, card-style next-video swipe, episode strip, double-tap skip, up-next card, one-tap PC screen with lock-zoom and magnifier click, snappier remote. PC: Show in folder button in preview panel.",
+  "date": "2026-12-15",
+  "sig": "NAauQxjUaA1pjeNAJRwFC2Se-TNKkNjgmQM9UZYdZFYVAuJf0TEcLjBLCnJtrGiz_0fJP5bgMomTQ6Jid8-IDA"
 }

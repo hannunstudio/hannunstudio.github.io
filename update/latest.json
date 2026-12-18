@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999999",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999999/HannunStudio-Setup-1.9.9999999999.exe",
-  "sha256": "8186975e88f7fcd07aadf257b302ef23bb1e6e59e7d8acc7d15f5e14922a7f56",
-  "size": 177037176,
-  "notes": "파일 › 지도에 3D 보기, 음악 · 책에 3D 진열장을 새로 넣었어요. 음반은 턴테이블에서 돌고, 책은 앞으로 나와 펼쳐져요.",
-  "notesEn": "New 3D view for the file map (Files > Map > 3D) and a walnut 3D display case for music and books: records spin on a turntable, books slide out and open.",
+  "version": "1.9.99999999991",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999991/HannunStudio-Setup-1.9.99999999991.exe",
+  "sha256": "a8a175d1a228f4c48556a1f77a35eaab76c0d8a7d616818cbee767b6a4396858",
+  "size": 177041808,
+  "notes": "폰 앱: 화면 설정(색감 · 밝기 · 재질 · 글씨체 · 글씨 크기)과 'PC 에서 재생 중' 막대를 넣고, 영상이 많을 때 더 빨리 열리게 했어요.",
+  "notesEn": "Phone app: new screen settings (color mood that follows the PC or your own pick, light/dark, material, font, text size), a Now playing on PC bar, and faster opening and scrolling with large libraries.",
   "date": "2026-12-18",
-  "sig": "T8_mXqUje0soOxYHoL7JmJRST13B_2oo1qdcFHy85y88anQhg6wT6Y3B_VUY8NqchzPnrrkgyyJ-RLejF9gtBw"
+  "sig": "y3_THVxDAeIzRrxBbUvQyB9kwJe50p7arAV_OapV8qjMZdlzoED8H-oWks4m1vI7xbMVM-1JQLl7wKc1lT97AQ"
 }

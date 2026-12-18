@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9999999998",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999998/HannunStudio-Setup-1.9.9999999998.exe",
-  "sha256": "4414fb3f9fd3f75287d04f0568cf5b457cb9804895f77708b48728cf0e76e8c3",
-  "size": 176967276,
-  "notes": "보안을 크게 강화했어요. 폰 연결의 화면 잠금과 파일 접근을 더 엄격하게 확인하고, 이름이 특이한 폴더나 게임도 안전하게 다뤄요. 폰 브라우저로 컴퓨터 게임을 조작할 때는 컴퓨터에서 [허용]을 한 번 눌러 주세요.",
-  "notesEn": "Stronger security: stricter screen-lock and file-access checks for phone connections, and safer handling of unusually named folders and games. When you control a PC game from a phone browser, click Allow once on the PC.",
-  "date": "2026-12-16",
-  "sig": "HWr4Kj3HoLtuOwCqZhux6lAvCaokf3vzDH3Eg4djY-uVYRBKjeMX4iNCh-YYK9eAsA6wtAxFj6gEq76_xJqeDg"
+  "version": "1.9.9999999999",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.9999999999/HannunStudio-Setup-1.9.9999999999.exe",
+  "sha256": "8186975e88f7fcd07aadf257b302ef23bb1e6e59e7d8acc7d15f5e14922a7f56",
+  "size": 177037176,
+  "notes": "파일 › 지도에 3D 보기, 음악 · 책에 3D 진열장을 새로 넣었어요. 음반은 턴테이블에서 돌고, 책은 앞으로 나와 펼쳐져요.",
+  "notesEn": "New 3D view for the file map (Files > Map > 3D) and a walnut 3D display case for music and books: records spin on a turntable, books slide out and open.",
+  "date": "2026-12-18",
+  "sig": "T8_mXqUje0soOxYHoL7JmJRST13B_2oo1qdcFHy85y88anQhg6wT6Y3B_VUY8NqchzPnrrkgyyJ-RLejF9gtBw"
 }

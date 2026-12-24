@@ -1,10 +1,10 @@
 {
-  "version": "1.9.99999999993",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999993/HannunStudio-Setup-1.9.99999999993.exe",
-  "sha256": "78e5100aeddc7c6c636a6cd09cff67a6c43c94c5d57a0678a828bd634af76da0",
-  "size": 196577362,
-  "notes": "폰: 영상을 밀면 다음 영상이 바로 이어지고, 옆으로 밀거나 10초를 넘기면 장면 띠로 어디쯤인지 보여요. 목록은 단추를 눌러야 나와요 · PC: 막대를 끌면 큰 화면이 바로 따라오고, 재생목록을 열어도 영상이 가려지지 않아요. 다음 단추에 마우스를 올리면 다음 영상 장면이 미리 보여요",
-  "notesEn": "Phone: swipe and the next video starts right away; swiping sideways or skipping 10 seconds shows a strip of scenes so you know where you are. The list opens only when you tap it · PC: the picture follows as you drag the seek bar, and the playlist no longer covers the video. Hover over Next to preview the next video",
-  "date": "2026-12-23",
-  "sig": "OxK5koIQWzwKcrNdyngXO5Y3esWuJHxby0Wkau8vlYWtz-LW0LB6nbmMO0EAxbb4D-JH29CksWk_tp5JvC1sCA"
+  "version": "1.9.99999999994",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999994/HannunStudio-Setup-1.9.99999999994.exe",
+  "sha256": "e25f25f2f9bd54653471f03f8a2a868f8769c7ae55d05d1be2b08fa552fa7c17",
+  "size": 196592389,
+  "notes": "책을 한 쪽 · 두 쪽 모양으로 봐도 읽던 곳부터 열려요. 읽던 기록이 0%로 지워지던 것도 고쳤어요\n홈으로 나와 있을 때 게임 창이 홈을 덮지 않아요\n파일을 정리했을 뿐인데 랜섬웨어 경고가 뜨던 문제를 고쳤어요\n창이 좁으면 홈의 보기 방식이 단추 하나로 접혀서 단추끼리 겹치지 않아요\n영어 화면: 어색한 번역과 빠진 문구를 1,100곳 넘게 고쳤어요. 보드도 영어로 나와요\n폰 연결에 쓰는 보안 부품을 새 버전으로 바꿨어요",
+  "notesEn": "Books open where you left off in one-page and two-page view too, and your progress no longer resets to 0%\nThe game window no longer covers Home when you go back to it\nFixed false ransomware warnings after tidying up your files\nIn narrow windows, the view styles on Home fold into one button so buttons no longer overlap\nEnglish: fixed over 1,100 awkward or missing phrases, and the Board is now in English\nUpdated the security component used for phone connections",
+  "date": "2026-12-24",
+  "sig": "9QRc18gQyB_qkdXw0nVhG9Aw-uGwBgf8FiSWp-X-5SlnLCfrCXnUTIvzT10IHOk0_5ZsjOgkbgoOG07LQL-wCA"
 }

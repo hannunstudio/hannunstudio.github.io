@@ -1,10 +1,10 @@
 {
-  "version": "1.9.99999999994",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999994/HannunStudio-Setup-1.9.99999999994.exe",
-  "sha256": "e25f25f2f9bd54653471f03f8a2a868f8769c7ae55d05d1be2b08fa552fa7c17",
-  "size": 196592389,
-  "notes": "책을 한 쪽 · 두 쪽 모양으로 봐도 읽던 곳부터 열려요. 읽던 기록이 0%로 지워지던 것도 고쳤어요\n홈으로 나와 있을 때 게임 창이 홈을 덮지 않아요\n파일을 정리했을 뿐인데 랜섬웨어 경고가 뜨던 문제를 고쳤어요\n창이 좁으면 홈의 보기 방식이 단추 하나로 접혀서 단추끼리 겹치지 않아요\n영어 화면: 어색한 번역과 빠진 문구를 1,100곳 넘게 고쳤어요. 보드도 영어로 나와요\n폰 연결에 쓰는 보안 부품을 새 버전으로 바꿨어요",
-  "notesEn": "Books open where you left off in one-page and two-page view too, and your progress no longer resets to 0%\nThe game window no longer covers Home when you go back to it\nFixed false ransomware warnings after tidying up your files\nIn narrow windows, the view styles on Home fold into one button so buttons no longer overlap\nEnglish: fixed over 1,100 awkward or missing phrases, and the Board is now in English\nUpdated the security component used for phone connections",
-  "date": "2026-12-24",
-  "sig": "9QRc18gQyB_qkdXw0nVhG9Aw-uGwBgf8FiSWp-X-5SlnLCfrCXnUTIvzT10IHOk0_5ZsjOgkbgoOG07LQL-wCA"
+  "version": "1.9.99999999995",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999995/HannunStudio-Setup-1.9.99999999995.exe",
+  "sha256": "317222e7b72ba1cb4d3c19d0c519000d55720e0e04fe2f3ca9af5508b56a810c",
+  "size": 196599949,
+  "notes": "폰 앱: 영상을 좌우로 밀면 화면이 손가락을 바로 따라와요. 시간은 맨 아래 가는 줄이 물결치며 보여 줘요\n폰 앱: 위아래로 넘기는 동안 다음 영상이 미리 움직여서 맞물려 넘어가요\n폰 앱: 재생 화면에서 배속 · 자막 · 구간 반복 · 화면 맞춤과 밝기를 바로 바꿀 수 있어요\n폰 앱: 폴더 안에서 뒤로 가기를 누르면 바로 위 폴더로 가요\n폰 앱 전용 즐겨찾기가 생겼어요. 영상이나 폴더에 넣어 두면 홈과 영상 탭에 모여요\n뒤로 가기는 폰 앱도 새 버전으로 바꿔야 제대로 돼요",
+  "notesEn": "Phone app: slide sideways and the picture follows your finger right away, with a thin wave at the bottom showing the time\nPhone app: the next video is already moving while you swipe up or down\nPhone app: change speed, subtitles, A-B repeat, screen fit and brightness right in the player\nPhone app: Back inside a folder now takes you to the folder above it\nPhone app: new phone-only favorites. Add videos or folders and find them on Home and in the Videos tab\nUpdate the phone app too so that Back works properly",
+  "date": "2026-12-25",
+  "sig": "_mCuDMu5MIqmOgNmOJPVq5f3LMXRlOwyG7fyulB7VNaZpZRKuAX-585aSITnEBoIFpjdAeHbrn4iibHiAQOcDw"
 }

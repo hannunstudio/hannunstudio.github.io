@@ -1,10 +1,10 @@
 {
-  "version": "1.9.99999999995",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999995/HannunStudio-Setup-1.9.99999999995.exe",
-  "sha256": "317222e7b72ba1cb4d3c19d0c519000d55720e0e04fe2f3ca9af5508b56a810c",
-  "size": 196599949,
-  "notes": "폰 앱: 영상을 좌우로 밀면 화면이 손가락을 바로 따라와요. 시간은 맨 아래 가는 줄이 물결치며 보여 줘요\n폰 앱: 위아래로 넘기는 동안 다음 영상이 미리 움직여서 맞물려 넘어가요\n폰 앱: 재생 화면에서 배속 · 자막 · 구간 반복 · 화면 맞춤과 밝기를 바로 바꿀 수 있어요\n폰 앱: 폴더 안에서 뒤로 가기를 누르면 바로 위 폴더로 가요\n폰 앱 전용 즐겨찾기가 생겼어요. 영상이나 폴더에 넣어 두면 홈과 영상 탭에 모여요\n뒤로 가기는 폰 앱도 새 버전으로 바꿔야 제대로 돼요",
-  "notesEn": "Phone app: slide sideways and the picture follows your finger right away, with a thin wave at the bottom showing the time\nPhone app: the next video is already moving while you swipe up or down\nPhone app: change speed, subtitles, A-B repeat, screen fit and brightness right in the player\nPhone app: Back inside a folder now takes you to the folder above it\nPhone app: new phone-only favorites. Add videos or folders and find them on Home and in the Videos tab\nUpdate the phone app too so that Back works properly",
+  "version": "1.9.99999999996",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999996/HannunStudio-Setup-1.9.99999999996.exe",
+  "sha256": "2d61f57c8ac951207ac0ada7f1a8d3ebce5f3e5394668a3701fca78adfd95b50",
+  "size": 196638416,
+  "notes": "메뉴를 19칸에서 11칸으로 줄였어요. 같이 쓰는 것끼리 한 칸에 모으고, 안에서 작은 단추로 골라요\n사진을 전체 · 폴더 · ZIP 세 가지로 볼 수 있어요. ZIP 도 폴더처럼 그 자리에서 펼쳐져요\n여러 화면: 영상 하나를 9칸으로 나눠 찾던 장면을 찾고, 안 본 영상 9편을 같이 틀어 놓고 고를 수 있어요\n시간 맞춰 보기: 볼 수 있는 시간을 고르면 그 안에 끝나는 영상으로 순서를 짜 줘요\n감상 기록이 달력으로 바뀌었어요. 본 것이 날짜마다 저절로 쌓여요\n웹 첫 화면에 이 시간에 자주 가던 곳 · 나중에 읽기 · 바로가기가 모여요\n게임 '다시 잡기' 와 사진 '색으로 찾기' 보기가 생겼어요\n고침: 책 두 쪽 보기에서 뒤로 갈수록 글이 잘리던 것, 홈 배너에 영상이 돌면 자동 잠금이 안 걸리던 것\n고침: 영상 목록+상세에서 600개 뒤가 안 나오던 것, 저장해 둔 사진 패널 배치가 안 불러와지던 것",
+  "notesEn": "The menu went from 19 tabs to 11. Related tabs share one spot, with small buttons inside\nPhotos has three views: All, Folders and ZIP. ZIPs now open in place like folders\nMulti view: split one video into 9 cells to find a scene, or play 9 unwatched videos at once and keep the ones you like\nFit my time: pick how long you have and get videos that end in time\nThe watch log is now a calendar that fills itself in\nThe web start page shows sites you visit around this hour, a reading list and your shortcuts\nNew views: pick up a game again, and find photos by color\nFixed: text was cut off in two-page book view, and auto lock did not start while a video played in the home banner\nFixed: the list + details view stopped after 600 videos, and saved photo panel layouts did not load",
   "date": "2026-12-25",
-  "sig": "_mCuDMu5MIqmOgNmOJPVq5f3LMXRlOwyG7fyulB7VNaZpZRKuAX-585aSITnEBoIFpjdAeHbrn4iibHiAQOcDw"
+  "sig": "kLhnjoqTH4cxEtQefHBZjUopDcJ5Vyb_1Qnl3uBOQMlNz89H18Ngd5kGFytVf4j28wXsV8XWNmxUZTryqs4iDw"
 }

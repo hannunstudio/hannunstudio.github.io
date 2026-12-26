@@ -161,7 +161,7 @@ footer a { color: var(--text2); text-decoration: none; margin-left: 16px; } foot
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .rv { opacity: 1; transform: none; } }
 /* 같은 줄의 카드는 높이를 맞추고 화면 사진은 맨 아래로 */
 .b { display: flex; flex-direction: column; }
-.b .shot { margin-top: auto; }
+.b .shot { margin-top: auto; } .b .tag { align-self: flex-start; }
 .b p { margin: 0 0 22px; } .b ul { margin-bottom: 22px; }
 .b .dd { margin-top: auto; }
 .brand, nav.links a { white-space: nowrap; }

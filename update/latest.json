@@ -1,10 +1,10 @@
 {
-  "version": "1.9.99999999996",
-  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999996/HannunStudio-Setup-1.9.99999999996.exe",
-  "sha256": "2d61f57c8ac951207ac0ada7f1a8d3ebce5f3e5394668a3701fca78adfd95b50",
-  "size": 196638416,
-  "notes": "메뉴를 19칸에서 11칸으로 줄였어요. 같이 쓰는 것끼리 한 칸에 모으고, 안에서 작은 단추로 골라요\n사진을 전체 · 폴더 · ZIP 세 가지로 볼 수 있어요. ZIP 도 폴더처럼 그 자리에서 펼쳐져요\n여러 화면: 영상 하나를 9칸으로 나눠 찾던 장면을 찾고, 안 본 영상 9편을 같이 틀어 놓고 고를 수 있어요\n시간 맞춰 보기: 볼 수 있는 시간을 고르면 그 안에 끝나는 영상으로 순서를 짜 줘요\n감상 기록이 달력으로 바뀌었어요. 본 것이 날짜마다 저절로 쌓여요\n웹 첫 화면에 이 시간에 자주 가던 곳 · 나중에 읽기 · 바로가기가 모여요\n게임 '다시 잡기' 와 사진 '색으로 찾기' 보기가 생겼어요\n고침: 책 두 쪽 보기에서 뒤로 갈수록 글이 잘리던 것, 홈 배너에 영상이 돌면 자동 잠금이 안 걸리던 것\n고침: 영상 목록+상세에서 600개 뒤가 안 나오던 것, 저장해 둔 사진 패널 배치가 안 불러와지던 것",
-  "notesEn": "The menu went from 19 tabs to 11. Related tabs share one spot, with small buttons inside\nPhotos has three views: All, Folders and ZIP. ZIPs now open in place like folders\nMulti view: split one video into 9 cells to find a scene, or play 9 unwatched videos at once and keep the ones you like\nFit my time: pick how long you have and get videos that end in time\nThe watch log is now a calendar that fills itself in\nThe web start page shows sites you visit around this hour, a reading list and your shortcuts\nNew views: pick up a game again, and find photos by color\nFixed: text was cut off in two-page book view, and auto lock did not start while a video played in the home banner\nFixed: the list + details view stopped after 600 videos, and saved photo panel layouts did not load",
-  "date": "2026-12-25",
-  "sig": "kLhnjoqTH4cxEtQefHBZjUopDcJ5Vyb_1Qnl3uBOQMlNz89H18Ngd5kGFytVf4j28wXsV8XWNmxUZTryqs4iDw"
+  "version": "1.9.99999999997",
+  "url": "https://github.com/hannunstudio/hannunstudio.github.io/releases/download/v1.9.99999999997/HannunStudio-Setup-1.9.99999999997.exe",
+  "sha256": "9b583a8e2b2f252f3c4ed702246634daa8a053ffe3a2b1f1976907fc06da8903",
+  "size": 196645979,
+  "notes": "영어로 쓸 때 한국어로 남아 있던 글자를 영어로 바꿨어요\n여러 화면의 영상 길이와 빠르기, '⋯ 더보기' 안의 단추 이름, 카드와 보드의 작은 표시, 폰의 미리 보기 표시가 이제 영어로 나와요",
+  "notesEn": "English screens: text that was still showing in Korean is now in English\nThis covers video lengths and speeds in Multi view, button names in the More menu, small badges on cards and the board, and the preview badge on the phone",
+  "date": "2026-12-27",
+  "sig": "0n6u7HAF_YzVtbk-VT-7KLhyQeEr9p7Tn38a6L_LM8-L7tpxIFQoD-TugA_ZOxruVBji9TJQGt5SgF2zsTCBBQ"
 }
